@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#070b18">
+<title>404 — Page not found | SakinduStore</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{min-height:100%}
+  body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI","Noto Sans Sinhala","Poppins",system-ui,sans-serif;color:#fff;background:#04050d;display:flex;align-items:center;justify-content:center;padding:24px;overflow-x:hidden;}
+  body::before{content:"";position:fixed;inset:-20%;z-index:-1;background:radial-gradient(38% 34% at 14% 18%,rgba(10,132,255,.5),transparent 70%),radial-gradient(34% 30% at 88% 12%,rgba(191,90,242,.42),transparent 70%),radial-gradient(40% 34% at 78% 82%,rgba(255,55,95,.32),transparent 70%),radial-gradient(36% 32% at 20% 86%,rgba(48,209,88,.24),transparent 70%);}
+  .card{width:min(92vw,440px);text-align:center;padding:34px 24px 28px;border-radius:32px;background:linear-gradient(135deg,rgba(255,255,255,.18),rgba(255,255,255,.06));border:1px solid rgba(255,255,255,.2);box-shadow:inset 0 1.5px 0 rgba(255,255,255,.4),0 20px 60px rgba(0,0,0,.45);-webkit-backdrop-filter:blur(16px) saturate(160%);backdrop-filter:blur(16px) saturate(160%);}
+  .logo{font-weight:800;font-size:1.15rem;margin-bottom:14px;letter-spacing:-.02em} .logo span{color:#64d2ff}
+  .code{font-size:6.2rem;font-weight:800;line-height:1;letter-spacing:-.04em;background:linear-gradient(90deg,#64d2ff,#bf5af2 55%,#ff375f);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;}
+  h1{font-size:1.2rem;margin:10px 0 6px} p{color:rgba(235,235,245,.65);font-size:.9rem;line-height:1.55;margin-bottom:20px}
+  .path{display:inline-block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;vertical-align:bottom;font-family:monospace;font-size:.78rem;background:rgba(0,0,0,.3);border-radius:8px;padding:2px 8px;margin-top:6px;color:#ff8a80}
+  .btns{display:flex;flex-direction:column;gap:10px}
+  a.b{display:block;padding:14px;border-radius:999px;font-weight:800;text-decoration:none;color:#fff;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1)}
+  a.b.p{background:linear-gradient(180deg,#52acff,#0a84ff 55%,#0a6fe0);box-shadow:inset 0 1.5px 0 rgba(255,255,255,.55),0 10px 26px rgba(10,132,255,.45)}
+  a.b:active{transform:scale(.97)}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="logo">Sakindu<span>Store</span></div>
+  <div class="code">404</div>
+  <h1>ඔබ හොයපු පිටුව හම්බුනේ නැහැ 😕</h1>
+  <p>මේ link එක වැරදියි, නැත්නම් පිටුව ඉවත් කරලා.<br><span class="path" id="path"></span></p>
+  <div class="btns">
+    <a class="b p" id="home" href="/">🏠 Home Page එකට යන්න</a>
+    <a class="b" id="games" href="/#games">🎮 Games බලන්න</a>
+    <a class="b" href="https://wa.me/94760627795" target="_blank" rel="noopener">💬 WhatsApp එකෙන් අපිට කියන්න</a>
+  </div>
+</div>
+<script>
+/* GitHub Pages serves this file for any missing URL, so every path here has to be absolute.
+   On a project site (user.github.io/repo/) the store lives under /repo/ — find that base by looking for the store's own index.html. */
+(function(){
+  document.getElementById('path').textContent = location.pathname + location.search;
+  var seg = location.pathname.split('/')[1] || '';
+  var cands = ['/']; if(seg && seg.indexOf('.') < 0) cands.push('/' + seg + '/');
+  function set(base){ document.getElementById('home').href = base; document.getElementById('games').href = base + '#games'; }
+  (function probe(i){
+    if(i >= cands.length) return;
+    fetch(cands[i] + 'index.html', { cache: 'no-store' }).then(function(r){ return r.ok ? r.text() : ''; })
+      .then(function(t){ if(/SakinduStore|Sakindu/i.test(t)) set(cands[i]); else probe(i + 1); }).catch(function(){ probe(i + 1); });
+  })(0);
+})();
+</script>
+</body>
+</html>

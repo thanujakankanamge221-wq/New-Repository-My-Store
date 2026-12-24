@@ -1,0 +1,3138 @@
+{
+ "source": "baasiltopup.com",
+ "markup": 1.2,
+ "fetched": "2026-12-21",
+ "note": "price = Baasil LKR price x 1.20 (Codashop x 1.25 when it is cheaper)",
+ "games": [
+  {
+   "name": "PUBG Mobile",
+   "match": [
+    "PUBG Mobile",
+    "pubgm",
+    "pubgmobile"
+   ],
+   "packages": [
+    {
+     "label": "Weekly Deal Pack 1",
+     "base": 370,
+     "price": 444
+    },
+    {
+     "label": "Prime (1 Month)",
+     "base": 370,
+     "price": 444
+    },
+    {
+     "label": "First Purchase Pack",
+     "base": 370,
+     "price": 444
+    },
+    {
+     "label": "57 + 3 Extra UC",
+     "base": 390,
+     "price": 468
+    },
+    {
+     "label": "60 WOW Coins",
+     "base": 390,
+     "price": 468
+    },
+    {
+     "label": "Prime (3 Months)",
+     "base": 1100,
+     "price": 1320
+    },
+    {
+     "label": "Upgradable Firearm Materials Pack",
+     "base": 1100,
+     "price": 1320
+    },
+    {
+     "label": "Weekly Deal Pack 2",
+     "base": 1110,
+     "price": 1332
+    },
+    {
+     "label": "Weekly Mythic Emblem Value Pack",
+     "base": 1110,
+     "price": 1332
+    },
+    {
+     "label": "Mythic Emblem Pack",
+     "base": 1850,
+     "price": 2220
+    },
+    {
+     "label": "300 + 25 Extra UC",
+     "base": 1930,
+     "price": 2316
+    },
+    {
+     "label": "325 WOW Coins",
+     "base": 1960,
+     "price": 2352
+    },
+    {
+     "label": "Elite Pass LV1-50",
+     "base": 2140,
+     "price": 2568
+    },
+    {
+     "label": "Prime (6 Months)",
+     "base": 2210,
+     "price": 2652
+    },
+    {
+     "label": "Prime Plus (1 Month)",
+     "base": 3650,
+     "price": 4380
+    },
+    {
+     "label": "600 + 60 Extra UC",
+     "base": 3870,
+     "price": 4644
+    },
+    {
+     "label": "660 WOW Coins",
+     "base": 3920,
+     "price": 4704
+    },
+    {
+     "label": "Elite Pass LV1-100",
+     "base": 4300,
+     "price": 5160
+    },
+    {
+     "label": "Prime (12 Months)",
+     "base": 4330,
+     "price": 5196
+    },
+    {
+     "label": "1500 + 300 Extra UC",
+     "base": 9670,
+     "price": 11604
+    },
+    {
+     "label": "1800 WOW Coins",
+     "base": 9800,
+     "price": 11760
+    },
+    {
+     "label": "Elite Pass Plus LV1-100",
+     "base": 10740,
+     "price": 12888
+    },
+    {
+     "label": "Prime Plus (3 Months)",
+     "base": 10950,
+     "price": 13140
+    },
+    {
+     "label": "3000 + 850 Extra UC",
+     "base": 19330,
+     "price": 23196
+    },
+    {
+     "label": "3850 WOW Coins",
+     "base": 19600,
+     "price": 23520
+    },
+    {
+     "label": "6000 + 2100 Extra UC",
+     "base": 38650,
+     "price": 46380
+    },
+    {
+     "label": "8100 WOW Coins",
+     "base": 39210,
+     "price": 47052
+    },
+    {
+     "label": "Prime Plus (6 Months)",
+     "base": 21640,
+     "price": 25968
+    },
+    {
+     "label": "Prime Plus (12 Months)",
+     "base": 43280,
+     "price": 51936
+    }
+   ]
+  },
+  {
+   "name": "Blood Strike",
+   "match": [
+    "Blood Strike",
+    "bloodstrike"
+   ],
+   "packages": [
+    {
+     "label": "51 Gold",
+     "base": 160,
+     "price": 192
+    },
+    {
+     "label": "049deal",
+     "base": 160,
+     "price": 192
+    },
+    {
+     "label": "Ultra Skin Lucky Chest",
+     "base": 160,
+     "price": 192
+    },
+    {
+     "label": "100 + 5 Gold",
+     "base": 290,
+     "price": 348
+    },
+    {
+     "label": "099deal",
+     "base": 310,
+     "price": 372
+    },
+    {
+     "label": "Lucky Bag Week",
+     "base": 310,
+     "price": 372
+    },
+    {
+     "label": "199deal",
+     "base": 640,
+     "price": 768
+    },
+    {
+     "label": "Level Up Pass",
+     "base": 640,
+     "price": 768
+    },
+    {
+     "label": "300 + 20 Gold",
+     "base": 880,
+     "price": 1056
+    },
+    {
+     "label": "299deal",
+     "base": 960,
+     "price": 1152
+    },
+    {
+     "label": "399deal",
+     "base": 1290,
+     "price": 1548
+    },
+    {
+     "label": "Strike Pass Elite",
+     "base": 1290,
+     "price": 1548
+    },
+    {
+     "label": "500 + 40 Gold",
+     "base": 1470,
+     "price": 1764
+    },
+    {
+     "label": "499deal",
+     "base": 1610,
+     "price": 1932
+    },
+    {
+     "label": "599deal",
+     "base": 1910,
+     "price": 2292
+    },
+    {
+     "label": "699deal",
+     "base": 2230,
+     "price": 2676
+    },
+    {
+     "label": "799deal",
+     "base": 2550,
+     "price": 3060
+    },
+    {
+     "label": "899deal",
+     "base": 2910,
+     "price": 3492
+    },
+    {
+     "label": "Strike Pass Premium",
+     "base": 2910,
+     "price": 3492
+    },
+    {
+     "label": "1000 + 100 Gold",
+     "base": 2950,
+     "price": 3540
+    },
+    {
+     "label": "999deal",
+     "base": 3230,
+     "price": 3876
+    },
+    {
+     "label": "2000 + 260 Gold",
+     "base": 5910,
+     "price": 7092
+    },
+    {
+     "label": "5000 + 800 Gold",
+     "base": 14720,
+     "price": 17664
+    }
+   ]
+  },
+  {
+   "name": "Mobile Legends (Singapore)",
+   "match": [
+    "Mobile Legend",
+    "Mobile Legends",
+    "mobilelegend",
+    "mobilelegends",
+    "mlbb"
+   ],
+   "packages": [
+    {
+     "label": "14 Diamonds",
+     "base": 90,
+     "price": 108
+    },
+    {
+     "label": "42 Diamonds",
+     "base": 280,
+     "price": 336
+    },
+    {
+     "label": "First Top Up 50+Bonus Diamonds",
+     "base": 370,
+     "price": 444
+    },
+    {
+     "label": "70 Diamonds",
+     "base": 460,
+     "price": 552
+    },
+    {
+     "label": "Weekly Diamond Pass",
+     "base": 800,
+     "price": 960
+    },
+    {
+     "label": "140 Diamonds",
+     "base": 930,
+     "price": 1116
+    },
+    {
+     "label": "First Top Up 150+Bonus Diamonds",
+     "base": 1090,
+     "price": 1308
+    },
+    {
+     "label": "First Top Up 250+Bonus Diamonds",
+     "base": 1810,
+     "price": 2172
+    },
+    {
+     "label": "284 Diamonds",
+     "base": 1860,
+     "price": 2232
+    },
+    {
+     "label": "355 Diamonds",
+     "base": 2330,
+     "price": 2796
+    },
+    {
+     "label": "429 Diamonds",
+     "base": 2790,
+     "price": 3348
+    },
+    {
+     "label": "First Top Up 500+Bonus Diamonds",
+     "base": 3680,
+     "price": 4416
+    },
+    {
+     "label": "716 Diamonds",
+     "base": 4650,
+     "price": 5580
+    },
+    {
+     "label": "1084 Diamonds",
+     "base": 7070,
+     "price": 8484
+    },
+    {
+     "label": "1446 Diamonds",
+     "base": 9280,
+     "price": 11136
+    },
+    {
+     "label": "2976 Diamonds",
+     "base": 18610,
+     "price": 22332
+    },
+    {
+     "label": "7502 Diamonds",
+     "base": 46430,
+     "price": 55716
+    }
+   ]
+  },
+  {
+   "name": "8 Ball Pool",
+   "match": [
+    "8 Ball Pool",
+    "8ballpool"
+   ],
+   "packages": [
+    {
+     "label": "Golden Spin",
+     "base": 285,
+     "price": 342
+    },
+    {
+     "label": "5 Scratchers",
+     "base": 440,
+     "price": 528
+    },
+    {
+     "label": "3 Golden Shots",
+     "base": 575,
+     "price": 690
+    },
+    {
+     "label": "20 Cash",
+     "base": 575,
+     "price": 690
+    },
+    {
+     "label": "20 000 Coins",
+     "base": 575,
+     "price": 690
+    },
+    {
+     "label": "15 Scratchers",
+     "base": 1395,
+     "price": 1674
+    },
+    {
+     "label": "Pool Coda Bundle",
+     "base": 1395,
+     "price": 1674
+    },
+    {
+     "label": "52 000 Coins",
+     "base": 1440,
+     "price": 1728
+    },
+    {
+     "label": "50 Cash",
+     "base": 1440,
+     "price": 1728
+    },
+    {
+     "label": "110 Cash",
+     "base": 2875,
+     "price": 3450
+    },
+    {
+     "label": "112 000 Coins",
+     "base": 2875,
+     "price": 3450
+    },
+    {
+     "label": "250 Cash",
+     "base": 5755,
+     "price": 6906
+    },
+    {
+     "label": "256 000 Coins",
+     "base": 5755,
+     "price": 6906
+    }
+   ]
+  },
+  {
+   "name": "Valorant (Singapore)",
+   "match": [
+    "valorant-sg-pc",
+    "Valorant SG PC",
+    "Valorant PC"
+   ],
+   "packages": [
+    {
+     "label": "475 VP",
+     "base": 2140.0,
+     "price": 2568
+    },
+    {
+     "label": "1000 VP",
+     "base": 4280.0,
+     "price": 5136
+    },
+    {
+     "label": "2050 VP",
+     "base": 8260.0,
+     "price": 9912
+    },
+    {
+     "label": "3650 VP",
+     "base": 14390.0,
+     "price": 17268
+    },
+    {
+     "label": "5350 VP",
+     "base": 20520.0,
+     "price": 24624
+    },
+    {
+     "label": "11000 VP",
+     "base": 41350.0,
+     "price": 49620
+    }
+   ]
+  },
+  {
+   "name": "Genshin Impact",
+   "match": [
+    "genshin-impact",
+    "Genshin Impact"
+   ],
+   "packages": [
+    {
+     "label": "60 Genesis Crystals",
+     "base": 420.0,
+     "price": 504
+    },
+    {
+     "label": "300+30 Genesis Crystals",
+     "base": 1990.0,
+     "price": 2388
+    },
+    {
+     "label": "Blessing of the Welkin Moon",
+     "base": 2110.0,
+     "price": 2532
+    },
+    {
+     "label": "980+110 Genesis Crystals",
+     "base": 6025.0,
+     "price": 7230
+    },
+    {
+     "label": "1980+260 Genesis Crystals",
+     "base": 12130.0,
+     "price": 14556
+    },
+    {
+     "label": "3280+600 Genesis Crystals",
+     "base": 19610.0,
+     "price": 23532
+    },
+    {
+     "label": "6480+1600 Genesis Crystals",
+     "base": 38800.0,
+     "price": 46560
+    }
+   ]
+  },
+  {
+   "name": "Honor of Kings",
+   "match": [
+    "honor-of-kings",
+    "Honor Of Kings",
+    "Honor of King"
+   ],
+   "packages": [
+    {
+     "label": "16 Tokens",
+     "base": 70.0,
+     "price": 84
+    },
+    {
+     "label": "80 Tokens",
+     "base": 335.0,
+     "price": 402
+    },
+    {
+     "label": "Weekly Card",
+     "base": 365.0,
+     "price": 438
+    },
+    {
+     "label": "240 Tokens",
+     "base": 1005.0,
+     "price": 1206
+    },
+    {
+     "label": "Weekly Card Plus",
+     "base": 1090.0,
+     "price": 1308
+    },
+    {
+     "label": "400 Tokens",
+     "base": 1665.0,
+     "price": 1998
+    },
+    {
+     "label": "560 Tokens",
+     "base": 2335.0,
+     "price": 2802
+    },
+    {
+     "label": "800 + Bonus Tokens",
+     "base": 3360.0,
+     "price": 4032
+    },
+    {
+     "label": "1200 + Bonus Tokens",
+     "base": 5040.0,
+     "price": 6048
+    },
+    {
+     "label": "2400 + Bonus Tokens",
+     "base": 10085.0,
+     "price": 12102
+    },
+    {
+     "label": "4000 + Bonus Tokens",
+     "base": 16810.0,
+     "price": 20172
+    },
+    {
+     "label": "8000 + Bonus Tokens",
+     "base": 33625.0,
+     "price": 40350
+    }
+   ]
+  },
+  {
+   "name": "Delta Force Garena",
+   "match": [
+    "delta-force-garena",
+    "Delta Force Garena"
+   ],
+   "packages": [
+    {
+     "label": "18+1 Delta Coins",
+     "base": 120.0,
+     "price": 144
+    },
+    {
+     "label": "30+1 Delta Coins",
+     "base": 185.0,
+     "price": 222
+    },
+    {
+     "label": "60+2 Delta Coins",
+     "base": 370.0,
+     "price": 444
+    },
+    {
+     "label": "300+30 Delta Coins",
+     "base": 1850.0,
+     "price": 2220
+    },
+    {
+     "label": "420+54 Delta Coins",
+     "base": 2585.0,
+     "price": 3102
+    },
+    {
+     "label": "680+92 Delta Coins",
+     "base": 3665.0,
+     "price": 4398
+    },
+    {
+     "label": "1280+239 Delta Coins",
+     "base": 7340.0,
+     "price": 8808
+    },
+    {
+     "label": "1680+352 Delta Coins",
+     "base": 9165.0,
+     "price": 10998
+    },
+    {
+     "label": "3280+769 Delta Coins",
+     "base": 18480.0,
+     "price": 22176
+    },
+    {
+     "label": "6480+1815 Delta Coins",
+     "base": 36690.0,
+     "price": 44028
+    },
+    {
+     "label": "12960+3629 Delta Coins",
+     "base": 73380.0,
+     "price": 88056
+    },
+    {
+     "label": "19440+5444 Delta Coins",
+     "base": 110085.0,
+     "price": 132102
+    }
+   ]
+  },
+  {
+   "name": "Whiteout Survival",
+   "match": [
+    "whiteout-survival",
+    "Whiteout Survival"
+   ],
+   "packages": [
+    {
+     "label": "99 Frost Star",
+     "base": 455.0,
+     "price": 546
+    },
+    {
+     "label": "299 Frost Star",
+     "base": 1235.0,
+     "price": 1482
+    },
+    {
+     "label": "499 Frost Star",
+     "base": 2050.0,
+     "price": 2460
+    },
+    {
+     "label": "999 Frost Star",
+     "base": 4170.0,
+     "price": 5004
+    },
+    {
+     "label": "1999 Frost Star",
+     "base": 8370.0,
+     "price": 10044
+    },
+    {
+     "label": "4999 Frost Star",
+     "base": 20430.0,
+     "price": 24516
+    },
+    {
+     "label": "7499 Frost Star",
+     "base": 31415.0,
+     "price": 37698
+    },
+    {
+     "label": "9999 Frost Star",
+     "base": 41825.0,
+     "price": 50190
+    }
+   ]
+  },
+  {
+   "name": "Wuthering Waves",
+   "match": [
+    "wuthering-waves",
+    "Wuthering Waves",
+    "Wuthering Wave"
+   ],
+   "packages": [
+    {
+     "label": "60 Lunites",
+     "base": 315.0,
+     "price": 378
+    },
+    {
+     "label": "Lunite Subscription",
+     "base": 1600.0,
+     "price": 1920
+    },
+    {
+     "label": "300+30 Lunites",
+     "base": 1600.0,
+     "price": 1920
+    },
+    {
+     "label": "980+110 Lunites",
+     "base": 4830.0,
+     "price": 5796
+    },
+    {
+     "label": "1980+260 Lunites",
+     "base": 9655.0,
+     "price": 11586
+    },
+    {
+     "label": "3280+600 Lunites",
+     "base": 16000.0,
+     "price": 19200
+    },
+    {
+     "label": "6480+1600 Lunites",
+     "base": 31480.0,
+     "price": 37776
+    }
+   ]
+  },
+  {
+   "name": "Honkai Star Rail",
+   "match": [
+    "honkai-star-rail",
+    "Honkai Star Rail"
+   ],
+   "packages": [
+    {
+     "label": "60 Oneiric Shard",
+     "base": 420.0,
+     "price": 504
+    },
+    {
+     "label": "Express Supply Pass",
+     "base": 1690.0,
+     "price": 2028
+    },
+    {
+     "label": "300+30 Oneiric Shard",
+     "base": 1690.0,
+     "price": 2028
+    },
+    {
+     "label": "980+110 Oneiric Shard",
+     "base": 5230.0,
+     "price": 6276
+    },
+    {
+     "label": "1980+260 Oneiric Shard",
+     "base": 10430.0,
+     "price": 12516
+    },
+    {
+     "label": "3280+600 Oneiric Shard",
+     "base": 17085.0,
+     "price": 20502
+    },
+    {
+     "label": "6480+1600 Oneiric Shard",
+     "base": 33415.0,
+     "price": 40098
+    }
+   ]
+  },
+  {
+   "name": "Zenless Zone Zero",
+   "match": [
+    "zenless-zone-zero",
+    "Zenless Zone Zero"
+   ],
+   "packages": [
+    {
+     "label": "60 Monochrome",
+     "base": 370.0,
+     "price": 444
+    },
+    {
+     "label": "Inter-Knot",
+     "base": 1775.0,
+     "price": 2130
+    },
+    {
+     "label": "330 Monochrome",
+     "base": 1775.0,
+     "price": 2130
+    },
+    {
+     "label": "1090 Monochrome",
+     "base": 5385.0,
+     "price": 6462
+    },
+    {
+     "label": "2240 Monochrome",
+     "base": 11465.0,
+     "price": 13758
+    },
+    {
+     "label": "3880 Monochrome",
+     "base": 19030.0,
+     "price": 22836
+    },
+    {
+     "label": "8080 Monochrome",
+     "base": 35680.0,
+     "price": 42816
+    }
+   ]
+  },
+  {
+   "name": "Magic Chess",
+   "match": [
+    "magic-chess",
+    "Magic Chess"
+   ],
+   "packages": [
+    {
+     "label": "100 (50+50) Diamonds First Recharge",
+     "base": 275.0,
+     "price": 330
+    },
+    {
+     "label": "86 (78+8) Diamonds",
+     "base": 430.0,
+     "price": 516
+    },
+    {
+     "label": "Weekly Card",
+     "base": 680.0,
+     "price": 816
+    },
+    {
+     "label": "300 (150+150) Diamonds First Recharge",
+     "base": 820.0,
+     "price": 984
+    },
+    {
+     "label": "172 (156+16) Diamonds",
+     "base": 855.0,
+     "price": 1026
+    },
+    {
+     "label": "257 (234+23) Diamonds",
+     "base": 1275.0,
+     "price": 1530
+    },
+    {
+     "label": "500 (250+250) Diamonds First Recharge",
+     "base": 1365.0,
+     "price": 1638
+    },
+    {
+     "label": "344 (310+34) Diamonds",
+     "base": 1710.0,
+     "price": 2052
+    },
+    {
+     "label": "516 (465+51) Diamonds",
+     "base": 2565.0,
+     "price": 3078
+    },
+    {
+     "label": "1000 (500+500) Diamonds First Recharge",
+     "base": 2735.0,
+     "price": 3282
+    },
+    {
+     "label": "706 (625+81) Diamonds",
+     "base": 3410.0,
+     "price": 4092
+    },
+    {
+     "label": "1346 (1160+186) Diamonds",
+     "base": 6395.0,
+     "price": 7674
+    },
+    {
+     "label": "1825 (1547+278) Diamonds",
+     "base": 8520.0,
+     "price": 10224
+    },
+    {
+     "label": "2195 (1860+335) Diamonds",
+     "base": 10230.0,
+     "price": 12276
+    },
+    {
+     "label": "3688 (3099+589) Diamonds",
+     "base": 17050.0,
+     "price": 20460
+    },
+    {
+     "label": "5532 (4649+883) Diamonds",
+     "base": 25575.0,
+     "price": 30690
+    },
+    {
+     "label": "9288 (7740+1548) Diamonds",
+     "base": 42620.0,
+     "price": 51144
+    }
+   ]
+  },
+  {
+   "name": "LoL Wild Rift",
+   "match": [
+    "league-of-legends-wild-rift",
+    "LoL Wild Rift",
+    "League of Legends Wild Rift"
+   ],
+   "packages": [
+    {
+     "label": "425 Wild Cores",
+     "base": 1985.0,
+     "price": 2382
+    },
+    {
+     "label": "1000 Wild Cores",
+     "base": 4280.0,
+     "price": 5136
+    },
+    {
+     "label": "1850 Wild Cores",
+     "base": 7730.0,
+     "price": 9276
+    },
+    {
+     "label": "3275 Wild Cores",
+     "base": 13470.0,
+     "price": 16164
+    },
+    {
+     "label": "4800 Wild Cores",
+     "base": 19385.0,
+     "price": 23262
+    },
+    {
+     "label": "10000 Wild Cores",
+     "base": 39365.0,
+     "price": 47238
+    }
+   ]
+  },
+  {
+   "name": "Stumble Guys",
+   "match": [
+    "stumble-guys",
+    "Stumble Guys"
+   ],
+   "packages": [
+    {
+     "label": "250 Gems",
+     "base": 350.0,
+     "price": 420
+    },
+    {
+     "label": "800 Gems",
+     "base": 790.0,
+     "price": 948
+    },
+    {
+     "label": "1600 Gems + 75 Tokens",
+     "base": 1315.0,
+     "price": 1578
+    },
+    {
+     "label": "5000 Gems + 275 Tokens",
+     "base": 3245.0,
+     "price": 3894
+    }
+   ]
+  },
+  {
+   "name": "Blockman GO",
+   "match": [
+    "blockman-go",
+    "Blockman GO"
+   ],
+   "packages": [
+    {
+     "label": "60 G-Cubes",
+     "base": 385.0,
+     "price": 462
+    },
+    {
+     "label": "Premium Monthly Card",
+     "base": 1895.0,
+     "price": 2274
+    },
+    {
+     "label": "300 G-Cubes",
+     "base": 1895.0,
+     "price": 2274
+    },
+    {
+     "label": "Premium Pass",
+     "base": 2650.0,
+     "price": 3180
+    },
+    {
+     "label": "600 G-Cubes",
+     "base": 3785.0,
+     "price": 4542
+    },
+    {
+     "label": "Luxury Monthly Card",
+     "base": 3785.0,
+     "price": 4542
+    },
+    {
+     "label": "Deluxe Pass",
+     "base": 4915.0,
+     "price": 5898
+    },
+    {
+     "label": "1650 G-Cubes",
+     "base": 9450.0,
+     "price": 11340
+    },
+    {
+     "label": "3600 G-Cubes",
+     "base": 18890.0,
+     "price": 22668
+    },
+    {
+     "label": "8400 G-Cubes",
+     "base": 37785.0,
+     "price": 45342
+    }
+   ]
+  },
+  {
+   "name": "Identity V",
+   "match": [
+    "identity-v",
+    "Identity V"
+   ],
+   "packages": [
+    {
+     "label": "Inspirations Package",
+     "base": 365.0,
+     "price": 438
+    },
+    {
+     "label": "60 + 6 Echoes",
+     "base": 365.0,
+     "price": 438
+    },
+    {
+     "label": "185 + 18 Echoes",
+     "base": 1150.0,
+     "price": 1380
+    },
+    {
+     "label": "305 + 30 Echoes",
+     "base": 1830.0,
+     "price": 2196
+    },
+    {
+     "label": "Clues Package",
+     "base": 1840.0,
+     "price": 2208
+    },
+    {
+     "label": "690 + 69 Echoes",
+     "base": 3660.0,
+     "price": 4392
+    },
+    {
+     "label": "Memory Sphere Package",
+     "base": 3680.0,
+     "price": 4416
+    },
+    {
+     "label": "2025 + 202 Echoes",
+     "base": 11465.0,
+     "price": 13758
+    },
+    {
+     "label": "3330 + 333 Echoes",
+     "base": 18310.0,
+     "price": 21972
+    },
+    {
+     "label": "6590 + 659 Echoes",
+     "base": 36605.0,
+     "price": 43926
+    }
+   ]
+  },
+  {
+   "name": "Kingshot",
+   "match": [
+    "kingshot",
+    "Kingshot"
+   ],
+   "packages": [
+    {
+     "label": "999 Gems",
+     "base": 4220.0,
+     "price": 5064
+    },
+    {
+     "label": "1999 Gems",
+     "base": 8450.0,
+     "price": 10140
+    },
+    {
+     "label": "4999 Gems",
+     "base": 21125.0,
+     "price": 25350
+    },
+    {
+     "label": "9999 Gems",
+     "base": 42250.0,
+     "price": 50700
+    },
+    {
+     "label": "18495 Gems",
+     "base": 78145.0,
+     "price": 93774
+    },
+    {
+     "label": "29999 Gems",
+     "base": 126750.0,
+     "price": 152100
+    }
+   ]
+  },
+  {
+   "name": "State of Survival",
+   "match": [
+    "state-of-survival",
+    "State of Survival"
+   ],
+   "packages": [
+    {
+     "label": "100 Diamonds",
+     "base": 280.0,
+     "price": 336
+    },
+    {
+     "label": "500 Diamonds",
+     "base": 1395.0,
+     "price": 1674
+    },
+    {
+     "label": "1000 Diamonds",
+     "base": 2790.0,
+     "price": 3348
+    },
+    {
+     "label": "2000 Diamonds",
+     "base": 5580.0,
+     "price": 6696
+    },
+    {
+     "label": "5000 Diamonds",
+     "base": 13955.0,
+     "price": 16746
+    },
+    {
+     "label": "10000 Diamonds",
+     "base": 28375.0,
+     "price": 34050
+    },
+    {
+     "label": "20000 Diamonds",
+     "base": 55805.0,
+     "price": 66966
+    },
+    {
+     "label": "50000 Diamonds",
+     "base": 139500.0,
+     "price": 167400
+    },
+    {
+     "label": "100000 Diamonds",
+     "base": 283730.0,
+     "price": 340476
+    }
+   ]
+  },
+  {
+   "name": "Marvel Rivals",
+   "match": [
+    "marvel-rivals",
+    "Marvel Rivals",
+    "Marvel Rival"
+   ],
+   "packages": [
+    {
+     "label": "100 Lattices",
+     "base": 315.0,
+     "price": 378
+    },
+    {
+     "label": "500 Lattices",
+     "base": 1565.0,
+     "price": 1878
+    },
+    {
+     "label": "1000 Lattices",
+     "base": 3130.0,
+     "price": 3756
+    },
+    {
+     "label": "2180 Lattices",
+     "base": 6255.0,
+     "price": 7506
+    },
+    {
+     "label": "5680 Lattices",
+     "base": 15630.0,
+     "price": 18756
+    },
+    {
+     "label": "11680 Lattices",
+     "base": 31250.0,
+     "price": 37500
+    }
+   ]
+  },
+  {
+   "name": "Arena Breakout",
+   "match": [
+    "arena-breakout",
+    "Arena Breakout"
+   ],
+   "packages": [
+    {
+     "label": "Beginner Select",
+     "base": 280.0,
+     "price": 336
+    },
+    {
+     "label": "60 + 6 Bonds",
+     "base": 305.0,
+     "price": 366
+    },
+    {
+     "label": "Monthly Advanced Battle Pass Activation Pass",
+     "base": 320.0,
+     "price": 384
+    },
+    {
+     "label": "Bulletproof Case Privileges",
+     "base": 855.0,
+     "price": 1026
+    },
+    {
+     "label": "Monthly Premium Battle Pass Activation Pass",
+     "base": 1305.0,
+     "price": 1566
+    },
+    {
+     "label": "310 + 25 Bonds",
+     "base": 1545.0,
+     "price": 1854
+    },
+    {
+     "label": "Composite Case Privileges",
+     "base": 2530.0,
+     "price": 3036
+    },
+    {
+     "label": "630 + 45 Bonds",
+     "base": 3090.0,
+     "price": 3708
+    },
+    {
+     "label": "Quarterly Premium Battle Pass Bundle Activation Pass Bundle",
+     "base": 3920.0,
+     "price": 4704
+    },
+    {
+     "label": "1580 + 110 Bonds",
+     "base": 7715.0,
+     "price": 9258
+    },
+    {
+     "label": "3200 + 200 Bonds",
+     "base": 15450.0,
+     "price": 18540
+    },
+    {
+     "label": "6500 + 320 Bonds",
+     "base": 30845.0,
+     "price": 37014
+    }
+   ]
+  },
+  {
+   "name": "EA Sports FC Mobile",
+   "match": [
+    "ea-sports-fc-mobile",
+    "EA Sports FC Mobile"
+   ],
+   "packages": [
+    {
+     "label": "39 Silver",
+     "base": 175.0,
+     "price": 210
+    },
+    {
+     "label": "40 FC Points",
+     "base": 175.0,
+     "price": 210
+    },
+    {
+     "label": "99 Silver",
+     "base": 435.0,
+     "price": 522
+    },
+    {
+     "label": "100 FC Points",
+     "base": 435.0,
+     "price": 522
+    },
+    {
+     "label": "520 FC Points",
+     "base": 2045.0,
+     "price": 2454
+    },
+    {
+     "label": "499 Silver",
+     "base": 2045.0,
+     "price": 2454
+    },
+    {
+     "label": "999 Silver",
+     "base": 4395.0,
+     "price": 5274
+    },
+    {
+     "label": "1070 FC Points",
+     "base": 4395.0,
+     "price": 5274
+    },
+    {
+     "label": "2200 FC Points",
+     "base": 8485.0,
+     "price": 10182
+    },
+    {
+     "label": "1999 Silver",
+     "base": 8485.0,
+     "price": 10182
+    },
+    {
+     "label": "5750 FC Points",
+     "base": 20200.0,
+     "price": 24240
+    },
+    {
+     "label": "4999 Silver",
+     "base": 20200.0,
+     "price": 24240
+    },
+    {
+     "label": "9999 Silver",
+     "base": 43630.0,
+     "price": 52356
+    },
+    {
+     "label": "12000 FC Points",
+     "base": 43630.0,
+     "price": 52356
+    }
+   ]
+  },
+  {
+   "name": "King of Avalon",
+   "match": [
+    "king-of-avalon",
+    "King of Avalon"
+   ],
+   "packages": [
+    {
+     "label": "500 Diamonds",
+     "base": 1460.0,
+     "price": 1752
+    },
+    {
+     "label": "1000 Diamonds",
+     "base": 2940.0,
+     "price": 3528
+    },
+    {
+     "label": "2000 Diamonds",
+     "base": 6075.0,
+     "price": 7290
+    },
+    {
+     "label": "5000 Diamonds",
+     "base": 14755.0,
+     "price": 17706
+    },
+    {
+     "label": "10000 Diamonds",
+     "base": 29520.0,
+     "price": 35424
+    }
+   ]
+  },
+  {
+   "name": "Rainbow Six Mobile",
+   "match": [
+    "rainbow-six-mobile",
+    "Rainbow Six Mobile"
+   ],
+   "packages": [
+    {
+     "label": "50+200 Platinum First Purchase",
+     "base": 245.0,
+     "price": 294
+    },
+    {
+     "label": "110 Platinum",
+     "base": 335.0,
+     "price": 402
+    },
+    {
+     "label": "300 Platinum",
+     "base": 955.0,
+     "price": 1146
+    },
+    {
+     "label": "250+350 Platinum First Purchase",
+     "base": 1180.0,
+     "price": 1416
+    },
+    {
+     "label": "650 Platinum",
+     "base": 1800.0,
+     "price": 2160
+    },
+    {
+     "label": "1350 Platinum",
+     "base": 3575.0,
+     "price": 4290
+    },
+    {
+     "label": "1000+1700 Platinum First Purchase",
+     "base": 4655.0,
+     "price": 5586
+    },
+    {
+     "label": "3500 Platinum",
+     "base": 9270.0,
+     "price": 11124
+    },
+    {
+     "label": "2500+4500 Platinum First Purchase",
+     "base": 11585.0,
+     "price": 13902
+    },
+    {
+     "label": "7250 Platinum",
+     "base": 19305.0,
+     "price": 23166
+    },
+    {
+     "label": "11250 Platinum",
+     "base": 28555.0,
+     "price": 34266
+    }
+   ]
+  },
+  {
+   "name": "Tower of Fantasy",
+   "match": [
+    "tower-of-fantasy",
+    "Tower of Fantasy"
+   ],
+   "packages": [
+    {
+     "label": "60 Tanium",
+     "base": 350.0,
+     "price": 420
+    },
+    {
+     "label": "180 Tanium",
+     "base": 1055.0,
+     "price": 1266
+    },
+    {
+     "label": "310 Tanium",
+     "base": 1765.0,
+     "price": 2118
+    },
+    {
+     "label": "1020 Tanium",
+     "base": 5300.0,
+     "price": 6360
+    },
+    {
+     "label": "2080 Tanium",
+     "base": 10600.0,
+     "price": 12720
+    },
+    {
+     "label": "3480 Tanium",
+     "base": 17670.0,
+     "price": 21204
+    },
+    {
+     "label": "6980 Tanium",
+     "base": 35345.0,
+     "price": 42414
+    },
+    {
+     "label": "10480 Tanium",
+     "base": 53015.0,
+     "price": 63618
+    },
+    {
+     "label": "13980 Tanium",
+     "base": 70690.0,
+     "price": 84828
+    }
+   ]
+  },
+  {
+   "name": "Goddess of Victory: Nikke",
+   "match": [
+    "goddess-of-victory-nikke",
+    "Goddess of Victory: Nikke"
+   ],
+   "packages": [
+    {
+     "label": "60 + 1 Gem",
+     "base": 275.0,
+     "price": 330
+    },
+    {
+     "label": "120 + 3 Gem",
+     "base": 595.0,
+     "price": 714
+    },
+    {
+     "label": "320 + 10 Gem",
+     "base": 1345.0,
+     "price": 1614
+    },
+    {
+     "label": "720 + 120 Gem",
+     "base": 2710.0,
+     "price": 3252
+    },
+    {
+     "label": "1500 + 260 Gem",
+     "base": 5605.0,
+     "price": 6726
+    },
+    {
+     "label": "2300 + 400 Gem",
+     "base": 8155.0,
+     "price": 9786
+    },
+    {
+     "label": "4200 + 1000 Gem",
+     "base": 15305.0,
+     "price": 18366
+    },
+    {
+     "label": "6200 + 1500 Gem",
+     "base": 22115.0,
+     "price": 26538
+    }
+   ]
+  },
+  {
+   "name": "Love and Deepspace",
+   "match": [
+    "love-and-deepspace",
+    "Love and Deepspace"
+   ],
+   "packages": [
+    {
+     "label": "60 Crystals",
+     "base": 310.0,
+     "price": 372
+    },
+    {
+     "label": "Aurum Pass (30 Days)",
+     "base": 1550.0,
+     "price": 1860
+    },
+    {
+     "label": "300 Crystals+30 Diamonds",
+     "base": 1550.0,
+     "price": 1860
+    },
+    {
+     "label": "450 Crystals+90 Diamonds",
+     "base": 2170.0,
+     "price": 2604
+    },
+    {
+     "label": "980 Crystals+150 Diamonds",
+     "base": 4805.0,
+     "price": 5766
+    },
+    {
+     "label": "Companionship Pack",
+     "base": 5770.0,
+     "price": 6924
+    },
+    {
+     "label": "1980 Crystals+360 Diamonds",
+     "base": 9625.0,
+     "price": 11550
+    },
+    {
+     "label": "3280 Crystals + 720 Diamonds",
+     "base": 15410.0,
+     "price": 18492
+    },
+    {
+     "label": "6480 Crystals+1600 Diamonds",
+     "base": 31015.0,
+     "price": 37218
+    }
+   ]
+  },
+  {
+   "name": "AFK Journey",
+   "match": [
+    "afk-journey",
+    "AFK Journey"
+   ],
+   "packages": [
+    {
+     "label": "21 Dragon Crystals",
+     "base": 335.0,
+     "price": 402
+    },
+    {
+     "label": "Esperia Monthly - Classic Gazette",
+     "base": 1630.0,
+     "price": 1956
+    },
+    {
+     "label": "126 Dragon Crystals",
+     "base": 1630.0,
+     "price": 1956
+    },
+    {
+     "label": "294 Dragon Crystals",
+     "base": 3280.0,
+     "price": 3936
+    },
+    {
+     "label": "Esperia Monthly - Premium Gazette",
+     "base": 5140.0,
+     "price": 6168
+    },
+    {
+     "label": "588 Dragon Crystals",
+     "base": 6785.0,
+     "price": 8142
+    },
+    {
+     "label": "Growth Bundle",
+     "base": 9880.0,
+     "price": 11856
+    },
+    {
+     "label": "1554 Dragon Crystals",
+     "base": 16475.0,
+     "price": 19770
+    },
+    {
+     "label": "3150 Dragon Crystals",
+     "base": 32965.0,
+     "price": 39558
+    }
+   ]
+  },
+  {
+   "name": "Age of Empires Mobile",
+   "match": [
+    "age-of-empires-mobile",
+    "Age of Empires Mobile"
+   ],
+   "packages": [
+    {
+     "label": "99 Apex Coins",
+     "base": 360.0,
+     "price": 432
+    },
+    {
+     "label": "400 Empire Coins",
+     "base": 360.0,
+     "price": 432
+    },
+    {
+     "label": "2100 Empire Coins",
+     "base": 1690.0,
+     "price": 2028
+    },
+    {
+     "label": "499 Apex Coins",
+     "base": 1690.0,
+     "price": 2028
+    },
+    {
+     "label": "999 Apex Coins",
+     "base": 3520.0,
+     "price": 4224
+    },
+    {
+     "label": "4400 Empire Coins",
+     "base": 3520.0,
+     "price": 4224
+    },
+    {
+     "label": "1999 Apex Coins",
+     "base": 6935.0,
+     "price": 8322
+    },
+    {
+     "label": "9200 Empire Coins",
+     "base": 6935.0,
+     "price": 8322
+    },
+    {
+     "label": "24000 Empire Coins",
+     "base": 17890.0,
+     "price": 21468
+    },
+    {
+     "label": "4999 Apex Coins",
+     "base": 17890.0,
+     "price": 21468
+    },
+    {
+     "label": "9999 Apex Coins",
+     "base": 35475.0,
+     "price": 42570
+    },
+    {
+     "label": "50000 Empire Coins",
+     "base": 35475.0,
+     "price": 42570
+    }
+   ]
+  },
+  {
+   "name": "Black Clover M Asia",
+   "match": [
+    "black-clover-m-asia",
+    "Black Clover M Asia",
+    "Black Clover M"
+   ],
+   "packages": [
+    {
+     "label": "43 Black Crystals",
+     "base": 335.0,
+     "price": 402
+    },
+    {
+     "label": "Daily Summon Pack 1",
+     "base": 335.0,
+     "price": 402
+    },
+    {
+     "label": "Weekly Summon Pack 1",
+     "base": 1660.0,
+     "price": 1992
+    },
+    {
+     "label": "225 Black Crystals",
+     "base": 1660.0,
+     "price": 1992
+    },
+    {
+     "label": "Daily Summon Pack 2",
+     "base": 1660.0,
+     "price": 1992
+    },
+    {
+     "label": "Monthly Summon Pack 1",
+     "base": 3330.0,
+     "price": 3996
+    },
+    {
+     "label": "470 Black Crystals",
+     "base": 3330.0,
+     "price": 3996
+    },
+    {
+     "label": "980 Black Crystals",
+     "base": 6645.0,
+     "price": 7974
+    },
+    {
+     "label": "Weekly Summon Pack 2",
+     "base": 6645.0,
+     "price": 7974
+    },
+    {
+     "label": "Monthly Summon Pack 2",
+     "base": 9970.0,
+     "price": 11964
+    },
+    {
+     "label": "1560 Black Crystals",
+     "base": 9970.0,
+     "price": 11964
+    },
+    {
+     "label": "2630 Black Crystals",
+     "base": 16615.0,
+     "price": 19938
+    },
+    {
+     "label": "3750 Black Crystals",
+     "base": 23260.0,
+     "price": 27912
+    },
+    {
+     "label": "5650 Black Crystals",
+     "base": 33225.0,
+     "price": 39870
+    }
+   ]
+  },
+  {
+   "name": "Ragnarok Origin",
+   "match": [
+    "ragnarok-origin",
+    "Ragnarok Origin"
+   ],
+   "packages": [
+    {
+     "label": "40 Nyan Berry",
+     "base": 280.0,
+     "price": 336
+    },
+    {
+     "label": "Weekly Nyan Pass",
+     "base": 560.0,
+     "price": 672
+    },
+    {
+     "label": "125 Nyan Berry",
+     "base": 855.0,
+     "price": 1026
+    },
+    {
+     "label": "Nyan License",
+     "base": 1395.0,
+     "price": 1674
+    },
+    {
+     "label": "210 Nyan Berry",
+     "base": 1395.0,
+     "price": 1674
+    },
+    {
+     "label": "430 Nyan Berry",
+     "base": 2815.0,
+     "price": 3378
+    },
+    {
+     "label": "Nyan License Plus",
+     "base": 4285.0,
+     "price": 5142
+    },
+    {
+     "label": "900 Nyan Berry",
+     "base": 5815.0,
+     "price": 6978
+    },
+    {
+     "label": "Kafra Refining Pack (S)",
+     "base": 5815.0,
+     "price": 6978
+    },
+    {
+     "label": "Kafra Cat God Pack",
+     "base": 8575.0,
+     "price": 10290
+    },
+    {
+     "label": "Kafra Cogwheel Pack",
+     "base": 8575.0,
+     "price": 10290
+    },
+    {
+     "label": "Kafra Sigil Pack",
+     "base": 8575.0,
+     "price": 10290
+    },
+    {
+     "label": "2300 Nyan Berry",
+     "base": 14145.0,
+     "price": 16974
+    },
+    {
+     "label": "Kafra Refining Pack (L)",
+     "base": 14145.0,
+     "price": 16974
+    },
+    {
+     "label": "Kafra Acc. Pack",
+     "base": 28310.0,
+     "price": 33972
+    },
+    {
+     "label": "4800 Nyan Berry",
+     "base": 28310.0,
+     "price": 33972
+    },
+    {
+     "label": "9600 Nyan Berry",
+     "base": 56610.0,
+     "price": 67932
+    },
+    {
+     "label": "14400 Nyan Berry",
+     "base": 84910.0,
+     "price": 101892
+    },
+    {
+     "label": "19200 Nyan Berry",
+     "base": 113210.0,
+     "price": 135852
+    },
+    {
+     "label": "24000 Nyan Berry",
+     "base": 141520.0,
+     "price": 169824
+    }
+   ]
+  },
+  {
+   "name": "Lineage W",
+   "match": [
+    "lineage-w",
+    "Lineage W"
+   ],
+   "packages": [
+    {
+     "label": "40 Red Diamonds",
+     "base": 230.0,
+     "price": 276
+    },
+    {
+     "label": "120 Red Diamonds",
+     "base": 685.0,
+     "price": 822
+    },
+    {
+     "label": "Record of Conquest Key",
+     "base": 1145.0,
+     "price": 1374
+    },
+    {
+     "label": "RK's Enchantment Box",
+     "base": 1145.0,
+     "price": 1374
+    },
+    {
+     "label": "RK's Box",
+     "base": 1145.0,
+     "price": 1374
+    },
+    {
+     "label": "RK's Magic Doll Box",
+     "base": 2285.0,
+     "price": 2742
+    },
+    {
+     "label": "400 Red Diamonds",
+     "base": 2285.0,
+     "price": 2742
+    },
+    {
+     "label": "Journey of Growth Key",
+     "base": 2285.0,
+     "price": 2742
+    },
+    {
+     "label": "Fruits of Strength Key",
+     "base": 2285.0,
+     "price": 2742
+    },
+    {
+     "label": "RK's Morph Box",
+     "base": 2285.0,
+     "price": 2742
+    },
+    {
+     "label": "Shining Crate",
+     "base": 2285.0,
+     "price": 2742
+    },
+    {
+     "label": "Call of Destiny Key",
+     "base": 4560.0,
+     "price": 5472
+    },
+    {
+     "label": "W Membership (28d)",
+     "base": 6845.0,
+     "price": 8214
+    },
+    {
+     "label": "1200 Red Diamonds",
+     "base": 6845.0,
+     "price": 8214
+    },
+    {
+     "label": "2000 Red Diamonds",
+     "base": 11405.0,
+     "price": 13686
+    },
+    {
+     "label": "4000 Red Diamonds",
+     "base": 22800.0,
+     "price": 27360
+    },
+    {
+     "label": "10000 Red Diamonds",
+     "base": 56995.0,
+     "price": 68394
+    },
+    {
+     "label": "20000 Red Diamonds",
+     "base": 114000.0,
+     "price": 136800
+    }
+   ]
+  },
+  {
+   "name": "Once Human",
+   "match": [
+    "once-human",
+    "Once Human"
+   ],
+   "packages": [
+    {
+     "label": "62 Crystgin",
+     "base": 375.0,
+     "price": 450
+    },
+    {
+     "label": "339 Crystgin",
+     "base": 1885.0,
+     "price": 2262
+    },
+    {
+     "label": "Meta Pass (30Days)",
+     "base": 1950.0,
+     "price": 2340
+    },
+    {
+     "label": "Battle Pass (Advanced)",
+     "base": 3895.0,
+     "price": 4674
+    },
+    {
+     "label": "1120 Crystgin",
+     "base": 5655.0,
+     "price": 6786
+    },
+    {
+     "label": "Battle Pass (Deluxe)",
+     "base": 8970.0,
+     "price": 10764
+    },
+    {
+     "label": "2340 Crystgin",
+     "base": 11310.0,
+     "price": 13572
+    },
+    {
+     "label": "3979 Crystgin",
+     "base": 18850.0,
+     "price": 22620
+    },
+    {
+     "label": "8075 Crystgin",
+     "base": 37700.0,
+     "price": 45240
+    }
+   ]
+  },
+  {
+   "name": "Farlight 84",
+   "match": [
+    "farlight84",
+    "Farlight 84",
+    "farlight-84"
+   ],
+   "packages": [
+    {
+     "label": "5 Diamonds",
+     "base": 20.0,
+     "price": 24
+    },
+    {
+     "label": "10 Diamonds",
+     "base": 35.0,
+     "price": 42
+    },
+    {
+     "label": "20 Diamonds",
+     "base": 70.0,
+     "price": 84
+    },
+    {
+     "label": "30 Diamonds",
+     "base": 115.0,
+     "price": 138
+    },
+    {
+     "label": "40 Diamonds",
+     "base": 140.0,
+     "price": 168
+    },
+    {
+     "label": "50 Diamonds",
+     "base": 180.0,
+     "price": 216
+    },
+    {
+     "label": "60 Diamonds",
+     "base": 220.0,
+     "price": 264
+    },
+    {
+     "label": "80 Diamonds",
+     "base": 285.0,
+     "price": 342
+    },
+    {
+     "label": "100 Diamonds",
+     "base": 350.0,
+     "price": 420
+    },
+    {
+     "label": "165 Diamonds",
+     "base": 540.0,
+     "price": 648
+    },
+    {
+     "label": "220 Diamonds",
+     "base": 720.0,
+     "price": 864
+    },
+    {
+     "label": "330 Diamonds",
+     "base": 1040.0,
+     "price": 1248
+    },
+    {
+     "label": "880 Diamonds",
+     "base": 2755.0,
+     "price": 3306
+    },
+    {
+     "label": "2240 Diamonds",
+     "base": 7140.0,
+     "price": 8568
+    },
+    {
+     "label": "4700 Diamonds",
+     "base": 14290.0,
+     "price": 17148
+    }
+   ]
+  },
+  {
+   "name": "Teamfight Tactics",
+   "match": [
+    "teamfight-tactics",
+    "Teamfight Tactics"
+   ],
+   "packages": [
+    {
+     "label": "575 TFT Coins",
+     "base": 1900.0,
+     "price": 2280
+    },
+    {
+     "label": "1380 TFT Coins",
+     "base": 4240.0,
+     "price": 5088
+    },
+    {
+     "label": "2800 TFT Coins",
+     "base": 8480.0,
+     "price": 10176
+    },
+    {
+     "label": "4500 TFT Coins",
+     "base": 13595.0,
+     "price": 16314
+    },
+    {
+     "label": "6500 TFT Coins",
+     "base": 19445.0,
+     "price": 23334
+    },
+    {
+     "label": "13500 TFT Coins",
+     "base": 39175.0,
+     "price": 47010
+    }
+   ]
+  },
+  {
+   "name": "Azur Lane",
+   "match": [
+    "azur-lane",
+    "Azur Lane"
+   ],
+   "packages": [
+    {
+     "label": "Handful of Gems",
+     "base": 350.0,
+     "price": 420
+    },
+    {
+     "label": "Pile of Gems",
+     "base": 1755.0,
+     "price": 2106
+    },
+    {
+     "label": "Sack of Gems",
+     "base": 3500.0,
+     "price": 4200
+    },
+    {
+     "label": "Box of Gems",
+     "base": 7175.0,
+     "price": 8610
+    }
+   ]
+  },
+  {
+   "name": "League of Legends PC",
+   "match": [
+    "league-of-legends-pc",
+    "League of Legends PC",
+    "LoL PC"
+   ],
+   "packages": [
+    {
+     "label": "575 RP",
+     "base": 1865.0,
+     "price": 2238
+    },
+    {
+     "label": "1380 RP",
+     "base": 4160.0,
+     "price": 4992
+    },
+    {
+     "label": "2800 RP",
+     "base": 8315.0,
+     "price": 9978
+    },
+    {
+     "label": "4500 RP",
+     "base": 13335.0,
+     "price": 16002
+    },
+    {
+     "label": "6500 RP",
+     "base": 19065.0,
+     "price": 22878
+    },
+    {
+     "label": "13500 RP",
+     "base": 38420.0,
+     "price": 46104
+    }
+   ]
+  },
+  {
+   "name": "Delta Force PC",
+   "match": [
+    "delta-force-pc",
+    "Delta Force PC"
+   ],
+   "packages": [
+    {
+     "label": "18 Delta Coins",
+     "base": 90.0,
+     "price": 108
+    },
+    {
+     "label": "30 Delta Coins",
+     "base": 155.0,
+     "price": 186
+    },
+    {
+     "label": "60 Delta Coins",
+     "base": 305.0,
+     "price": 366
+    },
+    {
+     "label": "300+20 Delta Coins",
+     "base": 1520.0,
+     "price": 1824
+    },
+    {
+     "label": "420+40 Delta Coins",
+     "base": 2200.0,
+     "price": 2640
+    },
+    {
+     "label": "680+70 Delta Coins",
+     "base": 3035.0,
+     "price": 3642
+    },
+    {
+     "label": "1280+200 Delta Coins",
+     "base": 6070.0,
+     "price": 7284
+    },
+    {
+     "label": "1680+300 Delta Coins",
+     "base": 7585.0,
+     "price": 9102
+    },
+    {
+     "label": "3280+670 Delta Coins",
+     "base": 15175.0,
+     "price": 18210
+    },
+    {
+     "label": "6480+1620 Delta Coins",
+     "base": 30345.0,
+     "price": 36414
+    },
+    {
+     "label": "12960+3240 Delta Coins",
+     "base": 60680.0,
+     "price": 72816
+    },
+    {
+     "label": "19440+4860 Delta Coins",
+     "base": 91025.0,
+     "price": 109230
+    }
+   ]
+  },
+  {
+   "name": "Honkai Impact 3rd",
+   "match": [
+    "honkai-impact-3rd",
+    "Honkai Impact 3rd"
+   ],
+   "packages": [
+    {
+     "label": "30 B-Chips",
+     "base": 190.0,
+     "price": 228
+    },
+    {
+     "label": "65 B-Chips",
+     "base": 370.0,
+     "price": 444
+    },
+    {
+     "label": "65 Crystals",
+     "base": 370.0,
+     "price": 444
+    },
+    {
+     "label": "330 Crystals",
+     "base": 1795.0,
+     "price": 2154
+    },
+    {
+     "label": "330 B-Chips",
+     "base": 1795.0,
+     "price": 2154
+    },
+    {
+     "label": "Monthly-Card",
+     "base": 1795.0,
+     "price": 2154
+    },
+    {
+     "label": "660 Crystals",
+     "base": 3365.0,
+     "price": 4038
+    },
+    {
+     "label": "990 B-Chips",
+     "base": 5240.0,
+     "price": 6288
+    },
+    {
+     "label": "1320 B-Chips",
+     "base": 7110.0,
+     "price": 8532
+    },
+    {
+     "label": "1320 Crystals",
+     "base": 7110.0,
+     "price": 8532
+    },
+    {
+     "label": "1980 B-Chips",
+     "base": 10860.0,
+     "price": 13032
+    },
+    {
+     "label": "3300 B-Chips",
+     "base": 17975.0,
+     "price": 21570
+    },
+    {
+     "label": "3300 Crystals",
+     "base": 17975.0,
+     "price": 21570
+    },
+    {
+     "label": "6600 Crystals",
+     "base": 35960.0,
+     "price": 43152
+    },
+    {
+     "label": "6600 B-Chips",
+     "base": 35960.0,
+     "price": 43152
+    }
+   ]
+  },
+  {
+   "name": "Arena of Valor / RoV",
+   "match": [
+    "arena-of-valor-rov",
+    "Arena of Valor / RoV",
+    "Arena of Valor"
+   ],
+   "packages": [
+    {
+     "label": "11 Coupons",
+     "base": 115.0,
+     "price": 138
+    },
+    {
+     "label": "24 Coupons",
+     "base": 230.0,
+     "price": 276
+    },
+    {
+     "label": "60 Coupons",
+     "base": 565.0,
+     "price": 678
+    },
+    {
+     "label": "110 Coupons",
+     "base": 1020.0,
+     "price": 1224
+    },
+    {
+     "label": "185 Coupons",
+     "base": 1700.0,
+     "price": 2040
+    },
+    {
+     "label": "370 Coupons",
+     "base": 3395.0,
+     "price": 4074
+    },
+    {
+     "label": "620 Coupons",
+     "base": 5655.0,
+     "price": 6786
+    },
+    {
+     "label": "1240 Coupons",
+     "base": 11310.0,
+     "price": 13572
+    }
+   ]
+  },
+  {
+   "name": "MU Origin 3",
+   "match": [
+    "mu-origin-3",
+    "MU Origin 3"
+   ],
+   "packages": [
+    {
+     "label": "70 Divine Diamonds",
+     "base": 415.0,
+     "price": 498
+    },
+    {
+     "label": "350 Divine Diamonds",
+     "base": 2020.0,
+     "price": 2424
+    },
+    {
+     "label": "1050 Divine Diamonds",
+     "base": 5900.0,
+     "price": 7080
+    },
+    {
+     "label": "2100 Divine Diamonds",
+     "base": 12230.0,
+     "price": 14676
+    },
+    {
+     "label": "3500 Divine Diamonds",
+     "base": 20245.0,
+     "price": 24294
+    },
+    {
+     "label": "7000 Divine Diamonds",
+     "base": 40490.0,
+     "price": 48588
+    }
+   ]
+  },
+  {
+   "name": "Garena Undawn",
+   "match": [
+    "garena-undown",
+    "Garena Undawn",
+    "garena-undawn"
+   ],
+   "packages": [
+    {
+     "label": "101 RC",
+     "base": 485.0,
+     "price": 582
+    },
+    {
+     "label": "141 RC",
+     "base": 675.0,
+     "price": 810
+    },
+    {
+     "label": "203 RC",
+     "base": 965.0,
+     "price": 1158
+    },
+    {
+     "label": "Weekly Card",
+     "base": 1245.0,
+     "price": 1494
+    },
+    {
+     "label": "Monthly Card",
+     "base": 1920.0,
+     "price": 2304
+    },
+    {
+     "label": "410 RC",
+     "base": 1930.0,
+     "price": 2316
+    },
+    {
+     "label": "615 RC",
+     "base": 2890.0,
+     "price": 3468
+    },
+    {
+     "label": "720 RC",
+     "base": 3375.0,
+     "price": 4050
+    },
+    {
+     "label": "Growth Fund",
+     "base": 3850.0,
+     "price": 4620
+    },
+    {
+     "label": "825 RC",
+     "base": 3855.0,
+     "price": 4626
+    },
+    {
+     "label": "1040 RC",
+     "base": 4815.0,
+     "price": 5778
+    },
+    {
+     "label": "Ace Fund",
+     "base": 5485.0,
+     "price": 6582
+    },
+    {
+     "label": "Elite Fund",
+     "base": 5485.0,
+     "price": 6582
+    },
+    {
+     "label": "Glory Pass Premium",
+     "base": 5775.0,
+     "price": 6930
+    },
+    {
+     "label": "1465 RC",
+     "base": 6745.0,
+     "price": 8094
+    },
+    {
+     "label": "2095 RC",
+     "base": 9640.0,
+     "price": 11568
+    },
+    {
+     "label": "2950 RC",
+     "base": 13490.0,
+     "price": 16188
+    },
+    {
+     "label": "3175 RC",
+     "base": 14455.0,
+     "price": 17346
+    },
+    {
+     "label": "4250 RC",
+     "base": 19270.0,
+     "price": 23124
+    },
+    {
+     "label": "6480 RC",
+     "base": 28905.0,
+     "price": 34686
+    },
+    {
+     "label": "10890 RC",
+     "base": 48180.0,
+     "price": 57816
+    },
+    {
+     "label": "21960 RC",
+     "base": 96350.0,
+     "price": 115620
+    }
+   ]
+  },
+  {
+   "name": "Ragnarok M Classic",
+   "match": [
+    "ragnarok-m-classic",
+    "Ragnarok M Classic"
+   ],
+   "packages": [
+    {
+     "label": "1.8 Million Zeny",
+     "base": 925.0,
+     "price": 1110
+    },
+    {
+     "label": "3 Million + 60 Thousand Zeny",
+     "base": 1535.0,
+     "price": 1842
+    },
+    {
+     "label": "6.8 Million + 272 Thousand Zeny",
+     "base": 3070.0,
+     "price": 3684
+    },
+    {
+     "label": "Petty Double Zeny Supply Box",
+     "base": 3165.0,
+     "price": 3798
+    },
+    {
+     "label": "12.8 Million + 768 Thousand Zeny",
+     "base": 5495.0,
+     "price": 6594
+    },
+    {
+     "label": "Abundant Double Zeny Supply",
+     "base": 9460.0,
+     "price": 11352
+    },
+    {
+     "label": "32.8 Million + 2.7 Million Zeny",
+     "base": 13895.0,
+     "price": 16674
+    },
+    {
+     "label": "64.8 Million + 7.2 Million Zeny",
+     "base": 26680.0,
+     "price": 32016
+    },
+    {
+     "label": "64.8 Million + 7.2 Million Zeny x2",
+     "base": 53360.0,
+     "price": 64032
+    },
+    {
+     "label": "64.8 Million + 7.2 Million Zeny x3",
+     "base": 80040.0,
+     "price": 96048
+    },
+    {
+     "label": "64.8 Million + 7.2 Million Zeny x5",
+     "base": 133400.0,
+     "price": 160080
+    }
+   ]
+  },
+  {
+   "name": "Love Nikki",
+   "match": [
+    "love-nikki",
+    "Love Nikki"
+   ],
+   "packages": [
+    {
+     "label": "Discount Pack",
+     "base": 340.0,
+     "price": 408
+    },
+    {
+     "label": "Miracle Deal Pack",
+     "base": 340.0,
+     "price": 408
+    },
+    {
+     "label": "100 Diamonds",
+     "base": 620.0,
+     "price": 744
+    },
+    {
+     "label": "Gold Pack (S)",
+     "base": 1385.0,
+     "price": 1662
+    },
+    {
+     "label": "Star Coin Pack (S)",
+     "base": 1385.0,
+     "price": 1662
+    },
+    {
+     "label": "Stamina Pack (S)",
+     "base": 1385.0,
+     "price": 1662
+    },
+    {
+     "label": "260 Diamonds + Monthly Card",
+     "base": 1590.0,
+     "price": 1908
+    },
+    {
+     "label": "Gold Pack (M)",
+     "base": 2635.0,
+     "price": 3162
+    },
+    {
+     "label": "Star Coin Pack (M)",
+     "base": 2635.0,
+     "price": 3162
+    },
+    {
+     "label": "Stamina Pack (M)",
+     "base": 2635.0,
+     "price": 3162
+    },
+    {
+     "label": "550 Diamonds + Carnival Ticket",
+     "base": 3330.0,
+     "price": 3996
+    },
+    {
+     "label": "Starlight Pack",
+     "base": 4095.0,
+     "price": 4914
+    },
+    {
+     "label": "Stamina Pack",
+     "base": 4095.0,
+     "price": 4914
+    },
+    {
+     "label": "Glossy Gold Vault",
+     "base": 4095.0,
+     "price": 4914
+    },
+    {
+     "label": "1200 Diamonds",
+     "base": 6525.0,
+     "price": 7830
+    },
+    {
+     "label": "3100 Diamonds",
+     "base": 16880.0,
+     "price": 20256
+    },
+    {
+     "label": "6300 Diamonds",
+     "base": 33140.0,
+     "price": 39768
+    }
+   ]
+  },
+  {
+   "name": "Hago",
+   "match": [
+    "hago",
+    "Hago"
+   ],
+   "packages": [
+    {
+     "label": "9,200 Diamonds",
+     "base": 385.0,
+     "price": 462
+    },
+    {
+     "label": "18,800 Diamonds",
+     "base": 770.0,
+     "price": 924
+    },
+    {
+     "label": "45,800 Diamonds",
+     "base": 1835.0,
+     "price": 2202
+    },
+    {
+     "label": "93,800 Diamonds",
+     "base": 3680.0,
+     "price": 4416
+    },
+    {
+     "label": "187,800 Diamonds",
+     "base": 7370.0,
+     "price": 8844
+    },
+    {
+     "label": "373,800 Diamonds",
+     "base": 14585.0,
+     "price": 17502
+    }
+   ]
+  },
+  {
+   "name": "Hero Clash",
+   "match": [
+    "hero-clash",
+    "Hero Clash"
+   ],
+   "packages": [
+    {
+     "label": "299 Red Diamonds",
+     "base": 945.0,
+     "price": 1134
+    },
+    {
+     "label": "499 Red Diamonds",
+     "base": 1520.0,
+     "price": 1824
+    },
+    {
+     "label": "999 Red Diamonds",
+     "base": 3060.0,
+     "price": 3672
+    },
+    {
+     "label": "1499 Red Diamonds",
+     "base": 4790.0,
+     "price": 5748
+    },
+    {
+     "label": "1999 Red Diamonds",
+     "base": 6325.0,
+     "price": 7590
+    },
+    {
+     "label": "2499 Red Diamonds",
+     "base": 7670.0,
+     "price": 9204
+    },
+    {
+     "label": "4999 Red Diamonds",
+     "base": 15360.0,
+     "price": 18432
+    },
+    {
+     "label": "9999 Red Diamonds",
+     "base": 30735.0,
+     "price": 36882
+    },
+    {
+     "label": "19999 Red Diamonds",
+     "base": 60850.0,
+     "price": 73020
+    }
+   ]
+  },
+  {
+   "name": "Likee",
+   "match": [
+    "likee",
+    "Likee"
+   ],
+   "packages": [
+    {
+     "label": "100 Diamonds",
+     "base": 720.0,
+     "price": 864
+    },
+    {
+     "label": "200 Diamonds",
+     "base": 1435.0,
+     "price": 1722
+    },
+    {
+     "label": "500 Diamonds",
+     "base": 3590.0,
+     "price": 4308
+    },
+    {
+     "label": "1000 Diamonds",
+     "base": 7180.0,
+     "price": 8616
+    },
+    {
+     "label": "1500 Diamonds",
+     "base": 10770.0,
+     "price": 12924
+    },
+    {
+     "label": "2000 Diamonds",
+     "base": 14355.0,
+     "price": 17226
+    },
+    {
+     "label": "2500 Diamonds",
+     "base": 17945.0,
+     "price": 21534
+    },
+    {
+     "label": "3000 Diamonds",
+     "base": 21540.0,
+     "price": 25848
+    },
+    {
+     "label": "3500 Diamonds",
+     "base": 25120.0,
+     "price": 30144
+    },
+    {
+     "label": "4000 Diamonds",
+     "base": 28705.0,
+     "price": 34446
+    },
+    {
+     "label": "5000 Diamonds",
+     "base": 35880.0,
+     "price": 43056
+    },
+    {
+     "label": "10000 Diamonds",
+     "base": 71755.0,
+     "price": 86106
+    },
+    {
+     "label": "20000 Diamonds",
+     "base": 143515.0,
+     "price": 172218
+    }
+   ]
+  },
+  {
+   "name": "Lita",
+   "match": [
+    "lita",
+    "Lita"
+   ],
+   "packages": [
+    {
+     "label": "300 Lita Coins",
+     "base": 1015.0,
+     "price": 1218
+    },
+    {
+     "label": "600 Lita Coins",
+     "base": 2025.0,
+     "price": 2430
+    },
+    {
+     "label": "1000 Lita Coins",
+     "base": 3380.0,
+     "price": 4056
+    },
+    {
+     "label": "2000 Lita Coins",
+     "base": 6670.0,
+     "price": 8004
+    },
+    {
+     "label": "5000 Lita Coins",
+     "base": 15780.0,
+     "price": 18936
+    },
+    {
+     "label": "10000 Lita Coins",
+     "base": 31470.0,
+     "price": 37764
+    }
+   ]
+  },
+  {
+   "name": "LivU",
+   "match": [
+    "livu",
+    "LivU"
+   ],
+   "packages": [
+    {
+     "label": "650 Coin",
+     "base": 1410.0,
+     "price": 1692
+    },
+    {
+     "label": "1,250 Coin",
+     "base": 2710.0,
+     "price": 3252
+    },
+    {
+     "label": "990 Coin",
+     "base": 2910.0,
+     "price": 3492
+    },
+    {
+     "label": "1,800 Coin",
+     "base": 3900.0,
+     "price": 4680
+    },
+    {
+     "label": "3,500 Coin",
+     "base": 7580.0,
+     "price": 9096
+    },
+    {
+     "label": "7,000 Coin",
+     "base": 15160.0,
+     "price": 18192
+    },
+    {
+     "label": "15,000 Coin",
+     "base": 32475.0,
+     "price": 38970
+    },
+    {
+     "label": "20,000 Coin",
+     "base": 44800.0,
+     "price": 53760
+    },
+    {
+     "label": "35,000 Coin",
+     "base": 75770.0,
+     "price": 90924
+    },
+    {
+     "label": "50,000 Coin",
+     "base": 106055.0,
+     "price": 127266
+    },
+    {
+     "label": "70,000 Coin",
+     "base": 151545.0,
+     "price": 181854
+    },
+    {
+     "label": "100,000 Coin",
+     "base": 216490.0,
+     "price": 259788
+    },
+    {
+     "label": "150,000 Coin",
+     "base": 324735.0,
+     "price": 389682
+    }
+   ]
+  }
+ ]
+}
